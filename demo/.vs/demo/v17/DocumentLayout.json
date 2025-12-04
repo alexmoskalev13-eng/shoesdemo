@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|c:\\users\\alexm\\onedrive\\desktop\\shoes\\demo\\demo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\orderseditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\orderseditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\orderseditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\orderseditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\orderseditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\orderseditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\producteditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\producteditform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\producteditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AE6B444-C21F-4A61-B68B-EDD6821BF58B}|demo\\demo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\MainForm.cs",
+              "RelativeDocumentMoniker": "demo\\MainForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\demo\\demo\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\demo\\demo\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:04:26.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\OrdersEditForm.cs",
+              "RelativeDocumentMoniker": "demo\\OrdersEditForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\demo\\demo\\OrdersEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\demo\\demo\\OrdersEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:03:43.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\MainForm.cs",
+              "RelativeDocumentMoniker": "demo\\MainForm.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\MainForm.cs",
+              "RelativeToolTip": "demo\\MainForm.cs",
+              "ViewState": "AgIAAAADAAAAAAAAAAAYwBkDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:08:27.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "demo\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\MainForm.Designer.cs",
+              "RelativeToolTip": "demo\\MainForm.Designer.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:08:20.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\ProductEditForm.cs",
+              "RelativeDocumentMoniker": "demo\\ProductEditForm.cs",
+              "ToolTip": "C:\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\demo\\demo\\ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\college\\4 \u041A\u0423\u0420\u0421\\\u0423\u041F\\demo\\demo\\ProductEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:50:02.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\LoginForm.cs",
+              "RelativeDocumentMoniker": "demo\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "demo\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:45:10.571Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\OrdersEditForm.cs",
+              "RelativeDocumentMoniker": "demo\\OrdersEditForm.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\OrdersEditForm.cs",
+              "RelativeToolTip": "demo\\OrdersEditForm.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAYwDYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:03:52.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersEditForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\OrdersEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "demo\\OrdersEditForm.Designer.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\OrdersEditForm.Designer.cs",
+              "RelativeToolTip": "demo\\OrdersEditForm.Designer.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAAAQwA0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T08:04:02.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductEditForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\ProductEditForm.Designer.cs",
+              "RelativeDocumentMoniker": "demo\\ProductEditForm.Designer.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\ProductEditForm.Designer.cs",
+              "RelativeToolTip": "demo\\ProductEditForm.Designer.cs",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAQwFoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:59:52.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\ProductEditForm.cs",
+              "RelativeDocumentMoniker": "demo\\ProductEditForm.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\ProductEditForm.cs",
+              "RelativeToolTip": "demo\\ProductEditForm.cs",
+              "ViewState": "AgIAAC8CAAAAAAAAAAAYwEgCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:59:51.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "demo\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\LoginForm.Designer.cs",
+              "RelativeToolTip": "demo\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAQwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:45:31.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\LoginForm.cs",
+              "RelativeDocumentMoniker": "demo\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\LoginForm.cs",
+              "RelativeToolTip": "demo\\LoginForm.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:45:22.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\Program.cs",
+              "RelativeDocumentMoniker": "demo\\Program.cs",
+              "ToolTip": "C:\\Users\\alexm\\OneDrive\\Desktop\\shoes\\demo\\demo\\Program.cs",
+              "RelativeToolTip": "demo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:04:44.781Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 957,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
